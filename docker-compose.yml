@@ -1,0 +1,21 @@
+services:
+  risk-infra:
+    build:
+      context: .
+      dockerfile: Dockerfile
+    container_name: risk-infra
+    ports:
+      - "9094:9094"
+    environment:
+      - GRPC_PORT=9094
+      - LOG_LEVEL=INFO
+      - LOG_FORMAT=json
+      - MODEL_NAME=graphsage
+      - MODEL_VERSION=v1
+    restart: unless-stopped
+    healthcheck:
+      test: ["CMD", "python", "-c", "import socket; s=socket.socket(); s.connect(('localhost', 9094))"]
+      interval: 30s
+      timeout: 10s
+      retries: 3
+      start_period: 40s

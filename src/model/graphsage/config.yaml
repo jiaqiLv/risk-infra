@@ -1,0 +1,31 @@
+# GraphSAGE Configuration
+model:
+  # Input feature dimension
+  in_channels: 64
+
+  # Hidden layer dimension
+  hidden_channels: 128
+
+  # Output feature dimension
+  out_channels: 64
+
+  # Number of SAGE layers
+  num_layers: 2
+
+  # Aggregator type: 'mean', 'max', 'add', or 'meanmax'
+  aggregator: mean
+
+  # Dropout probability
+  dropout: 0.5
+
+  # Activation function: 'relu', 'leaky_relu', 'elu', 'gelu', 'tanh'
+  activation: relu
+
+  # Use bias in linear layers
+  bias: true
+
+  # Normalize features
+  normalize: false
+
+  # Project input features to hidden dimension
+  project_input: false

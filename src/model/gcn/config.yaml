@@ -1,0 +1,31 @@
+# GCN Configuration
+model:
+  # Input feature dimension
+  in_channels: 64
+
+  # Hidden layer dimension
+  hidden_channels: 128
+
+  # Output feature dimension
+  out_channels: 64
+
+  # Number of GCN layers
+  num_layers: 2
+
+  # Dropout probability
+  dropout: 0.5
+
+  # Activation function: 'relu', 'leaky_relu', 'elu', 'gelu', 'tanh'
+  activation: relu
+
+  # Use bias in linear layers
+  bias: true
+
+  # Normalize features
+  normalize: false
+
+  # Use improved GCN variant (adds self-loops and symmetric normalization)
+  improved: false
+
+  # Add self-loops to the adjacency matrix
+  add_self_loops: true

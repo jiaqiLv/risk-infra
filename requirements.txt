@@ -1,0 +1,11 @@
+grpcio==1.76.0
+grpcio-tools==1.76.0
+pydantic==2.10.6
+pydantic-settings==2.8.1
+# torch==2.1.0
+torch-geometric==2.6.1
+torch-scatter==2.1.2
+torch-sparse==0.6.3
+pyyaml==6.0.2
+numpy==1.26.4
+structlog==24.1.0
